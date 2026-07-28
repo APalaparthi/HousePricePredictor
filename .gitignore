@@ -1,0 +1,17 @@
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore your virtual environment
+env_job/
+env_dissertation/
+venv/
+.venv/
+
+# Ignore Python caches
+__pycache__/
+*.pyc
+
+# Ignore heavy data or model files (essential for your dissertation)
+*.pth
+*.h5
+data/
